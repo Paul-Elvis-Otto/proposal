@@ -9,7 +9,6 @@
   columns: 1,
   show-word-count: true,
 )
-)
 
 = Introduction
 #lorem(90)
