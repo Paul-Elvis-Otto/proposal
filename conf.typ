@@ -89,6 +89,7 @@
   doc
 
   if show-bibliograpy {
+    pagebreak()
     bibliography("references.bib", style: "harvard-cite-them-right")
   }
 
