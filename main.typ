@@ -1,10 +1,10 @@
 #import "conf.typ": conf
 
 #show: conf.with(
-  title: [],
-  subtitle: [Proposal],
+  title: [Title],
+  subtitle: [Subtitle],
   abstract: none,
-  // toc: true,
+  toc: true,
   show-bibliograpy: true,
   columns: 1,
   show-word-count: true,
